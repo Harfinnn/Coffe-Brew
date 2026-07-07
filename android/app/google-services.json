@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "826845555927",
+    "project_id": "brewmate-17a9e",
+    "storage_bucket": "brewmate-17a9e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:826845555927:android:e73182db2fd67e1b779492",
+        "android_client_info": {
+          "package_name": "com.example.hello_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAT9TDH3ofYy0KSCIF0oLA7jgbJFt007FY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
